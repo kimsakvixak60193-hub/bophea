@@ -1,0 +1,6 @@
+{
+  "name": "KASATOP Film",
+  "description": "Prime Video-inspired Khmer and English 4K cinema streaming platform for Android and iOS with Movies, TV Series, Offline Downloads, Watchlist, and Flutter, Laravel, PostgreSQL and pgAdmin4 architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

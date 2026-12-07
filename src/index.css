@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Kantumruy Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Kantumruy Pro", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-navy-950: #070C18;
+  --color-navy-900: #0D1526;
+  --color-navy-800: #131F38;
+  --color-navy-700: #1D2D4D;
+  --color-electric-500: #00A8E8;
+  --color-electric-400: #38BDF8;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #070C18;
+    color: #F1F5F9;
+    font-family: "Plus Jakarta Sans", "Kantumruy Pro", sans-serif;
+  }
+
+  .font-khmer {
+    font-family: "Kantumruy Pro", "Plus Jakarta Sans", sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle dark-navy scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070C18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1D2D4D;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00A8E8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
